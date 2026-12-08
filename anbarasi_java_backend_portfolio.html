@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Anbarasi T — Java Backend Developer with 5 years of experience in banking and financial services.">
+<title>Anbarasi T | Java Backend Developer</title>
+<style>
+:root{--bg:#090d18;--panel:#111827;--panel2:#151f31;--text:#edf2fb;--muted:#a8b3c7;--line:#263247;--accent:#8b9cff;--accent2:#54d6c7;--max:1120px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 80% 0%,#1a2340 0,transparent 38%),var(--bg);color:var(--text);font:16px/1.65 Inter,ui-sans-serif,system-ui,-apple-system,"Segoe UI",sans-serif}
+a{color:inherit;text-decoration:none}.wrap{width:min(var(--max),calc(100% - 40px));margin:auto}
+header{position:sticky;top:0;z-index:10;background:#090d18df;backdrop-filter:blur(14px);border-bottom:1px solid #ffffff12}
+nav{height:72px;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{font-weight:800;letter-spacing:.4px}.brand span{color:var(--accent)}
+.navlinks{display:flex;gap:24px;color:var(--muted);font-size:14px}.navlinks a:hover,.textlink:hover{color:var(--accent)}
+.menu{display:none;background:none;border:1px solid var(--line);color:var(--text);padding:8px 12px;border-radius:9px}
+.hero{padding:100px 0 82px;display:grid;grid-template-columns:1.4fr .8fr;gap:60px;align-items:center}
+.eyebrow{color:var(--accent2);font-size:13px;text-transform:uppercase;letter-spacing:2px;font-weight:700}
+h1{font-size:clamp(42px,6vw,72px);line-height:1.08;letter-spacing:-2.8px;margin:18px 0}
+h1 span{background:linear-gradient(100deg,var(--accent),var(--accent2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{font-size:19px;color:var(--muted);max-width:670px}
+.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
+.btn{display:inline-flex;align-items:center;justify-content:center;padding:12px 18px;border-radius:11px;font-weight:700;font-size:14px;border:1px solid var(--line);transition:.2s}
+.btn.primary{background:linear-gradient(110deg,#7789ff,#4bcbbb);color:#07111c;border:0}.btn:hover{transform:translateY(-2px)}
+.hero-card{background:linear-gradient(145deg,#19243a,#101725);border:1px solid var(--line);border-radius:22px;padding:28px;box-shadow:0 25px 70px #0005}
+.hero-card .initials{width:76px;height:76px;border-radius:22px;display:grid;place-items:center;background:linear-gradient(135deg,#8291ff,#52d3c2);color:#09111d;font-size:26px;font-weight:900}
+.hero-card h3{margin:18px 0 4px;font-size:21px}.hero-card p{color:var(--muted);margin:0}
+.stats{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:24px}
+.stat{background:#ffffff08;border:1px solid #ffffff10;padding:14px;border-radius:12px}.stat strong{display:block;font-size:22px}.stat small{color:var(--muted)}
+section{padding:74px 0;border-top:1px solid #ffffff0d}.section-head{margin-bottom:30px}.kicker{color:var(--accent2);text-transform:uppercase;letter-spacing:1.8px;font-size:12px;font-weight:800}
+h2{font-size:clamp(29px,4vw,42px);letter-spacing:-1.2px;margin:7px 0 10px}.sub{color:var(--muted);max-width:740px;margin:0}
+.about-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:28px}.card{background:linear-gradient(145deg,var(--panel),#0e1523);border:1px solid var(--line);border-radius:17px;padding:25px}
+.card p{color:var(--muted);margin:0}.focus-list{display:grid;gap:13px}.focus-item{display:flex;gap:12px;align-items:flex-start}.dot{width:8px;height:8px;background:var(--accent2);border-radius:50%;margin-top:9px;flex:none}
+.skill-groups{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}.skill-group h3{font-size:16px;margin:0 0 14px}.tags{display:flex;flex-wrap:wrap;gap:8px}.tag{padding:7px 11px;border:1px solid #34415b;background:#ffffff08;border-radius:8px;color:#dce5f6;font-size:13px}
+.timeline{position:relative;padding-left:25px}.timeline:before{content:"";position:absolute;left:5px;top:8px;bottom:8px;width:1px;background:#405071}
+.timeline-item{position:relative;margin-bottom:22px}.timeline-item:before{content:"";position:absolute;left:-25px;top:8px;width:11px;height:11px;border-radius:50%;background:var(--accent2);box-shadow:0 0 0 5px #54d6c71a}
+.meta{color:var(--accent2);font-size:13px;font-weight:700}.timeline h3{margin:5px 0}.timeline p,.timeline li{color:var(--muted)}ul{padding-left:20px;margin:10px 0 0}li{margin:7px 0}
+.project-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}.project{position:relative;overflow:hidden}.project:after{content:"";position:absolute;width:160px;height:160px;border-radius:50%;background:#8291ff10;right:-65px;top:-65px}.project h3{font-size:22px;margin:0 0 6px}.project .client{color:var(--accent2);font-size:13px;font-weight:700}.project p{color:var(--muted)}.project ul{position:relative;z-index:1}
+.cert-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.cert{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:19px}.cert strong{display:block;margin-bottom:7px}.cert span{font-size:13px;color:var(--muted)}
+.contact-box{display:flex;align-items:center;justify-content:space-between;gap:25px;background:linear-gradient(110deg,#182440,#102b31);border:1px solid #3a5366;border-radius:20px;padding:32px}.contact-box p{color:var(--muted);margin:5px 0 0}.contact-links{display:flex;flex-wrap:wrap;gap:10px}
+footer{padding:28px 0;color:#8491a8;font-size:13px;text-align:center}
+@media(max-width:800px){.hero{grid-template-columns:1fr;gap:30px;padding-top:70px}.hero-card{max-width:520px}.about-grid,.skill-groups,.project-grid{grid-template-columns:1fr}.cert-grid{grid-template-columns:1fr}.contact-box{align-items:flex-start;flex-direction:column}.navlinks{display:none;position:absolute;top:72px;left:0;right:0;padding:18px 20px;background:#0d1422;flex-direction:column;border-bottom:1px solid var(--line)}.navlinks.open{display:flex}.menu{display:block}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+</head>
+<body>
+<header><div class="wrap"><nav>
+<a class="brand" href="#home">ANBARASI<span>.</span></a>
+<div class="navlinks" id="navlinks"><a href="#about">About</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#credentials">Education</a><a href="#contact">Contact</a></div>
+<button class="menu" id="menu" aria-label="Toggle navigation" aria-expanded="false">Menu</button>
+</nav></div></header>
+<main id="home">
+<div class="wrap hero">
+<div>
+<div class="eyebrow">Java Backend Developer · Chennai, India</div>
+<h1>Building reliable<br><span>backend systems.</span></h1>
+<p class="lead">Java Backend Developer with 5 years of experience developing and enhancing enterprise applications in banking and financial services.</p>
+<div class="actions"><a class="btn primary" href="#projects">Explore projects</a><a class="btn" href="mailto:anbarasit10@gmail.com">Contact me</a></div>
+</div>
+<aside class="hero-card">
+<div class="initials">AT</div><h3>Anbarasi T</h3><p>Associate Consultant · Capgemini</p>
+<div class="stats"><div class="stat"><strong>5 years</strong><small>IT experience</small></div><div class="stat"><strong>Banking</strong><small>Domain experience</small></div><div class="stat"><strong>Java 17</strong><small>Backend stack</small></div><div class="stat"><strong>REST</strong><small>API development</small></div></div>
+</aside>
+</div>
+<section id="about"><div class="wrap">
+<div class="section-head"><div class="kicker">Profile</div><h2>About me</h2><p class="sub">Backend engineering experience across application development, modernization, database integration, testing and production debugging.</p></div>
+<div class="about-grid">
+<div class="card"><p>I work with Core Java, Spring Boot, microservices and REST API development in enterprise banking applications. My experience includes enhancing backend functionality, modernizing Spring MVC applications to Spring Boot, integrating security and API services, implementing persistence-layer changes, writing unit tests and investigating application and deployment issues.</p></div>
+<div class="card focus-list">
+<div class="focus-item"><span class="dot"></span><div><strong>Backend development</strong><p>Java, Spring Boot, REST APIs and service integration</p></div></div>
+<div class="focus-item"><span class="dot"></span><div><strong>Application modernization</strong><p>Framework, Java version and dependency upgrade work</p></div></div>
+<div class="focus-item"><span class="dot"></span><div><strong>Quality and support</strong><p>Unit testing, debugging, monitoring and defect resolution</p></div></div>
+</div></div></div></section>
+<section id="skills"><div class="wrap">
+<div class="section-head"><div class="kicker">Technical toolkit</div><h2>Skills & technologies</h2></div>
+<div class="skill-groups">
+<div class="card skill-group"><h3>Programming</h3><div class="tags"><span class="tag">Core Java</span><span class="tag">Java 8</span><span class="tag">Java 11</span><span class="tag">Java 17</span><span class="tag">SQL</span></div></div>
+<div class="card skill-group"><h3>Backend & architecture</h3><div class="tags"><span class="tag">Spring Boot</span><span class="tag">Spring Framework</span><span class="tag">Spring MVC</span><span class="tag">Spring Security</span><span class="tag">Spring Data JPA</span><span class="tag">Hibernate</span><span class="tag">Microservices</span><span class="tag">REST APIs</span><span class="tag">API Gateway</span><span class="tag">Resilience4j</span></div></div>
+<div class="card skill-group"><h3>Security & data</h3><div class="tags"><span class="tag">OAuth 2.0</span><span class="tag">PingFederate</span><span class="tag">JWT</span><span class="tag">Access Token Validation</span><span class="tag">JDBC</span><span class="tag">MySQL</span><span class="tag">SQL Query Development</span></div></div>
+<div class="card skill-group"><h3>Testing & messaging</h3><div class="tags"><span class="tag">JUnit</span><span class="tag">Mockito</span><span class="tag">Unit Testing</span><span class="tag">Code Coverage</span><span class="tag">SonarQube</span><span class="tag">Apache Kafka</span></div></div>
+<div class="card skill-group"><h3>Build, DevOps & platforms</h3><div class="tags"><span class="tag">Maven</span><span class="tag">Gradle</span><span class="tag">Git</span><span class="tag">Jenkins</span><span class="tag">Harness</span><span class="tag">UrbanCode Deploy</span><span class="tag">AutoSys</span><span class="tag">Docker</span><span class="tag">Kubernetes</span><span class="tag">OpenShift</span><span class="tag">PCF</span><span class="tag">CI/CD</span></div></div>
+<div class="card skill-group"><h3>Monitoring & security tools</h3><div class="tags"><span class="tag">Splunk</span><span class="tag">AppDynamics</span><span class="tag">Elastic APM</span><span class="tag">Loglib</span><span class="tag">Checkmarx</span><span class="tag">Black Duck</span><span class="tag">HashiCorp Vault</span></div></div>
+</div></div></section>
+<section id="experience"><div class="wrap">
+<div class="section-head"><div class="kicker">Career</div><h2>Professional experience</h2></div>
+<div class="card"><div class="timeline">
+<div class="timeline-item"><div class="meta">DECEMBER 2021 – PRESENT · CHENNAI, INDIA</div><h3>Associate Consultant · Capgemini Technology Services India Limited</h3><p><strong>Client:</strong> Wells Fargo · Banking and Financial Services</p>
+<ul>
+<li>Developed and enhanced enterprise backend functionality using Core Java, including Java 8-based application development.</li>
+<li>Contributed to Spring MVC-to-Spring Boot modernization by updating framework components, dependencies and application configurations while maintaining existing business functionality.</li>
+<li>Developed and enhanced REST APIs and worked with existing microservices and API Gateway integrations for backend service communication.</li>
+<li>Worked with Spring Security, OAuth 2.0 and PingFederate integration for authentication and authorization, including access-token and JWT validation.</li>
+<li>Implemented assigned backend and persistence-layer changes using Hibernate and Spring Data JPA, with SQL and JDBC for database operations.</li>
+<li>Developed and maintained unit tests using JUnit and Mockito; addressed coverage gaps to meet the project's 80% code-coverage requirement, measured through SonarQube.</li>
+<li>Participated in Kafka migration and decommissioning activities, and Java 11 upgrade work involving source-code analysis, dependency updates and compatibility changes.</li>
+<li>Supported Docker-based containerization, Kubernetes and OpenShift deployments, PCF migration and Jenkins CI/CD workflows.</li>
+<li>Investigated application, runtime and deployment issues using Splunk, AppDynamics, Elastic APM and Loglib; supported code and dependency remediation using SonarQube, Checkmarx and Black Duck.</li>
+</ul></div>
+</div></div></div></section>
+<section id="projects"><div class="wrap">
+<div class="section-head"><div class="kicker">Selected work</div><h2>Project experience</h2><p class="sub">Project descriptions and contributions are presented at the scope stated in my resume.</p></div>
+<div class="project-grid">
+<article class="card project"><div class="client">WELLS FARGO · BANKING</div><h3>EasyPay</h3><p>Mortgage and Loan Payment Servicing</p><p>Java 17 and Spring Boot-based microservice application supporting mortgage and loan payment servicing. REST API and backend functionality for payment-related operations, loan information retrieval and integration with backend services.</p><div class="tags"><span class="tag">Java 17</span><span class="tag">Spring Boot</span><span class="tag">Microservices</span><span class="tag">REST APIs</span><span class="tag">Gradle</span><span class="tag">Resilience4j</span></div><ul><li>Worked on backend development and enhancements using Java 17 and Spring Boot.</li><li>Developed and enhanced REST API functionality for loan and payment-related operations.</li><li>Worked on payment processing involving amounts, funding-account information, fees, suspense amounts and payment dates.</li><li>Performed unit testing, backend debugging and defect resolution.</li></ul></article>
+<article class="card project"><div class="client">WELLS FARGO · BANKING</div><h3>ATM Assist</h3><p>ATM Status and Assistance Management</p><p>Enterprise banking application that manages ATM operational status and staff assistance workflows through REST APIs.</p><div class="tags"><span class="tag">Java 17</span><span class="tag">Spring Boot</span><span class="tag">REST APIs</span><span class="tag">Relational DB</span><span class="tag">Tomcat</span><span class="tag">OpenShift</span></div><ul><li>Implemented assigned REST API enhancements for processing and validating ATM status updates.</li><li>Developed assigned service-layer changes supporting the assistance lifecycle workflow.</li><li>Contributed to certificate-based request authentication, expiry validation and database-persistence enhancements.</li><li>Performed unit testing, debugging, defect fixes and deployment verification.</li></ul></article>
+</div></div></section>
+<section id="credentials"><div class="wrap">
+<div class="section-head"><div class="kicker">Qualifications</div><h2>Education & certifications</h2></div>
+<div class="cert-grid">
+<div class="cert"><strong>Microsoft Certified: Azure Developer Associate (AZ-204)</strong><span>February 2023</span></div>
+<div class="cert"><strong>Claude Certified: Architect Foundations</strong><span>Anthropic · October 2026</span></div>
+<div class="cert"><strong>Java Full Stack Developer Course</strong><span>Capgemini</span></div>
+</div>
+<div class="card" style="margin-top:15px"><strong>Bachelor of Engineering (B.E.) – Electrical and Electronics Engineering</strong><p style="margin-top:5px">Knowledge Institute of Technology, Salem · 2015–2019</p></div>
+</div></section>
+<section id="contact"><div class="wrap">
+<div class="contact-box"><div><div class="kicker">Get in touch</div><h2 style="margin-bottom:0">Let's connect.</h2><p>For Java Backend Developer opportunities and professional discussions.</p></div>
+<div class="contact-links"><a class="btn primary" href="mailto:anbarasit10@gmail.com">Email me</a><a class="btn" href="tel:+919994029835">Call</a><a class="btn" href="https://www.linkedin.com/in/anbarasi-t-542a69186/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a></div></div>
+</div></section>
+</main>
+<footer><div class="wrap">© <span id="year"></span> Anbarasi T · Java Backend Developer · Chennai, India</div></footer>
+<script>
+document.getElementById('year').textContent=new Date().getFullYear();
+const menu=document.getElementById('menu'),links=document.getElementById('navlinks');
+menu.addEventListener('click',()=>{const open=links.classList.toggle('open');menu.setAttribute('aria-expanded',String(open));});
+links.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{links.classList.remove('open');menu.setAttribute('aria-expanded','false');}));
+</script>
+</body></html>
